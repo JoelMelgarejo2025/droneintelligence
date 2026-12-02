@@ -1,0 +1,18 @@
+# DroneIntelligence — publicación estática en Hostinger
+Options -Indexes
+DirectoryIndex landing.html index.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# La nueva landing es la página principal del dominio.
+RewriteRule ^$ landing.html [L]
+# Mantener la aplicación GIS disponible en /app/ sin cambiar la URL.
+RewriteRule ^app/?$ /index.html [L]
+</IfModule>
+
+<IfModule mod_headers.c>
+<FilesMatch "\\.(html|css|js)$">
+Header set X-Content-Type-Options "nosniff"
+Header set Referrer-Policy "strict-origin-when-cross-origin"
+</FilesMatch>
+</IfModule>
