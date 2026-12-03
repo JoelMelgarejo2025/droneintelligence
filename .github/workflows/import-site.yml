@@ -1,0 +1,49 @@
+name: Import verified DroneIntelligence Site
+on:
+  push:
+    branches: [site-import-v24]
+    paths: ['.github/workflows/import-site.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify package and copy static site
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 30014cf357894c6fc3118d5f204479dc0d44ba66
+          python3 - <<'PY'
+          import hashlib, io, urllib.request, zipfile
+          from pathlib import Path, PurePosixPath
+
+          origin = 'https://droneintelligence-preview.gismaster.chatgpt.site/descarga/'
+          def read_part(index):
+              with urllib.request.urlopen(origin + f'paquete-{index}.bin', timeout=45) as response:
+                  return response.read(15_000_001)
+
+          data = read_part(1) + read_part(2)
+          assert len(data) == 29851358
+          assert hashlib.sha256(data).hexdigest() == '99baddc10ea3af49eed26a31c6e02e98f51eff18e8c3e3574c12baa32d42dfcf'
+          with zipfile.ZipFile(io.BytesIO(data)) as archive:
+              names = archive.namelist()
+              assert len(names) == len(set(names)) == 68 and archive.testzip() is None
+              for name in names:
+                  relative = PurePosixPath(name)
+                  assert relative.parts[0] == 'public' and '..' not in relative.parts
+                  target = Path(name)
+                  assert target.resolve().is_relative_to(Path('public').resolve())
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  target.write_bytes(archive.read(name))
+              assert 'public/.htaccess' in names and 'public/app/index.html' in names
+              assert sum(name.startswith('public/project-previews/') for name in names) == 4
+              assert Path('public/index.html').read_text().count('href="/app/">Probar demo</a>') == 1
+          PY
+          git add -- public
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Sync verified DroneIntelligence Site v24'
+          git push origin HEAD:refs/heads/main
