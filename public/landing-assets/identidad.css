@@ -1,0 +1,96 @@
+:root {
+  --di-bg: #0b0c0e;
+  --di-panel: #1c1e22;
+  --di-text: #fff;
+  --di-secondary: #8e959e;
+  --di-rule: #4e5258;
+}
+@font-face {
+  font-family: DroneInter;
+  src: url('/landing-assets/inter.ttf') format('truetype');
+  font-weight: 100 900;
+  font-display: swap;
+}
+html body {
+  background: var(--di-bg);
+  color: var(--di-text);
+  font-family: DroneInter, Arial, sans-serif;
+}
+.di-wordmark { white-space: nowrap; }
+.di-wordmark b { color: var(--di-text); font-weight: 700; }
+.di-wordmark span { color: var(--di-secondary); font-weight: 400; }
+.di-home :is(.wrap, .nav-wrap) { min-width: 0; }
+.di-home .site-header { background: #0b0c0ef5; }
+.di-home .nav-wrap { gap: clamp(12px, 2vw, 28px); }
+.di-home .nav-wrap nav { gap: clamp(10px, 1.5vw, 24px); font-size: 14px; }
+.di-home .nav-wrap nav a { color: #c1c6cc; }
+.di-home .hero { text-align: left; padding-top: clamp(46px, 7vw, 100px); }
+.di-home .hero h1 { max-width: 17ch; font-size: clamp(38px, 6vw, 86px); }
+.di-home .hero h1 span, .di-home .hero-copy { color: var(--di-secondary); }
+.di-home .hero-copy { font-size: clamp(16px, 2vw, 20px); max-width: 58ch; }
+.di-home .hero-actions { justify-content: flex-start; flex-wrap: wrap; gap: 18px; margin-bottom: 34px; }
+.di-home :is(.hero-caption, .capability-line, .section-heading .eyebrow .signal) { display: none; }
+.di-home .imagery-window { border-radius: 4px; box-shadow: none; }
+.di-home :is(.window-top, .window-bottom, .tool-detail) { background: var(--di-panel); }
+.di-home .section-space,
+.di-home .academy { padding-block: clamp(50px, 7vw, 92px); }
+.di-home :is(.section-heading > p, .platform-features p, .workflow-grid p, .faq-list details p, .course-copy p, .academy-feature p, .company-band p, .tool-detail > p) {
+  font-size: 16px;
+  color: #bec3ca;
+}
+.di-home :is(.section-heading h2, .academy > h2, .closing h2, .company-band h2) {
+  font-size: clamp(30px, 4.5vw, 52px);
+  color: var(--di-text);
+}
+.di-home :is(#proyectos, #capacidades) { background: var(--di-bg); }
+.di-home .course-card h3 { font-size: clamp(17px, 2vw, 21px); }
+.di-home .course-card:hover h3, .di-home .footer-top a:hover { text-decoration: underline; }
+.di-home :is(.academy-feature, .company-band) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 24px;
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--di-rule);
+  border-radius: 0;
+  box-shadow: none;
+  padding: 24px 0;
+}
+.di-home .company-band { padding-block: clamp(40px, 6vw, 72px); margin-block: 0; }
+.di-home .company-contact { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 14px; }
+.di-home .company-contact a { overflow-wrap: anywhere; }
+.di-home .project-card { border: 0; border-bottom: 1px solid var(--di-rule); border-radius: 0; box-shadow: none; background: transparent; }
+.di-home .tool-tab { border-radius: 0; }
+.di-home :is(.button, .text-link) { font-size: 14px; min-height: 44px; }
+.di-home .button { border-radius: 3px; box-shadow: none; }
+.di-home .hero-actions .button { color: var(--di-bg); background: var(--di-text); }
+.di-home .hero-actions .button:hover { background: #dce0e4; }
+.di-home .footer-top { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.di-home .footer-top > div { display: flex; flex-wrap: wrap; gap: 12px 22px; font-size: 14px; }
+.di-home .footer-bottom { flex-wrap: wrap; font-size: 13px; }
+.di-home .data-note { font-size: 14px; color: var(--di-secondary); }
+.di-public :is(.company-card, .course-card, .academy-feature) { box-shadow: none; }
+@media (max-width: 650px) {
+  .di-home .wrap { width: calc(100% - 36px); }
+  .di-home :is(.academy-feature, .company-band) { grid-template-columns: minmax(0, 1fr); }
+  .di-home :is(.academy-feature, .company-band) > .button { justify-self: start; }
+  .di-home .window-bottom { padding-inline: 10px; gap: 8px; }
+  .di-home .window-bottom > p { display: none; }
+  .di-home .image-coordinates { gap: 8px; }
+  .di-home .faq-list summary { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .di-home *, html:has(.di-home) { scroll-behavior: auto; }
+}
+.di-public :is(.company-card, .course-panel, .about-purpose, .university-grid > *, .spec-grid > *) {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--di-rule);
+  border-radius: 0;
+  box-shadow: none;
+}
+.di-public :is(.company-lead, .course-intro) { font-size: 1rem; }
+.di-public :is(.company-footer, .company-header nav) { flex-wrap: wrap; }
+.di-public .sales-form { background: var(--di-panel); border-radius: 4px; }
+#view-transition[hidden] { display: none !important; }
