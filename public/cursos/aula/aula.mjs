@@ -1,6 +1,6 @@
 const byId = (id) => document.getElementById(id);
 const lessons = [...document.querySelectorAll('.classroom-lesson')];
-const lessonLinks = [...document.querySelectorAll('.lesson-nav a')];
+const lessonLinks = [...document.querySelectorAll('.lesson-nav a[data-lesson]')];
 const courseSlug = 'dron-o-satelite';
 const message = byId('aula-estado');
 const complete = byId('completar');
@@ -8,7 +8,9 @@ const next = byId('siguiente');
 const previous = byId('anterior');
 const enroll = byId('inscribirme');
 const retry = byId('reintentar-aula');
+const titles = ['Drones y observación aérea', 'Dron o satélite: elegir la imagen', 'Uso responsable y calidad de datos'];
 let lessonIndex = 0;
+let quizMode = false;
 let enrolled = false;
 let accountId = null;
 let requestId = 0;
@@ -22,57 +24,73 @@ function tell(text, focus = false) {
 
 function render() {
   const current = lessons[lessonIndex];
+  byId('lesson-screen').hidden = quizMode;
+  byId('quiz-screen').hidden = !quizMode;
+  document.body.classList.toggle('quiz-mode', quizMode);
+  if (quizMode) return;
+  byId('lesson-title').textContent = titles[lessonIndex];
+  byId('lesson-kicker').textContent = 'MÓDULO 0' + (lessonIndex + 1);
+  byId('lesson-count').textContent = String(lessonIndex + 1);
   for (const [index, lesson] of lessons.entries()) {
     const active = index === lessonIndex;
-    lesson.hidden = false;
-    lesson.open = active;
-    if (!active) lesson.querySelector('video')?.pause();
+    lesson.hidden = !active;
     const link = lessonLinks[index];
     if (active) link.setAttribute('aria-current', 'step');
     else link.removeAttribute('aria-current');
-    link.querySelector('span').textContent = completed.has(lesson.id) ? 'Completada' : '';
+    link.querySelector('[data-estado]').textContent = completed.has(lesson.id) ? 'Completada' : '';
   }
-  next.hidden = lessonIndex === lessons.length - 1;
   previous.hidden = lessonIndex === 0;
+  next.hidden = lessonIndex === lessons.length - 1;
   complete.hidden = !enrolled;
   complete.disabled = busy || completed.has(current.id);
-  complete.textContent = completed.has(current.id) ? 'Lección completada' : 'Marcar lección completada';
+  complete.textContent = completed.has(current.id) ? 'Lección completada ✓' : 'Marcar lección completada';
   byId('avance-panel').hidden = !enrolled;
-  byId('avance').value = completed.size;
-  byId('avance-texto').textContent = completed.size + ' de ' + lessons.length + ' completadas';
+  byId('avance').value = Math.min(completed.size, lessons.length);
+  byId('avance-texto').textContent = Math.min(completed.size, lessons.length) + ' de ' + lessons.length + ' completadas';
 }
 
 function selectLesson(index, focus = false) {
   if (index < 0 || index >= lessons.length) return;
   lessonIndex = index;
+  quizMode = false;
   render();
-  if (focus) lessons[index].querySelector('h2').focus();
+  if (focus) byId('lesson-title').focus();
 }
 
-function locationLesson() {
-  return lessons.findIndex((lesson) => '#' + lesson.id === location.hash);
+function readRoute() {
+  const params = new URLSearchParams(location.search);
+  quizMode = params.get('quiz') === '1';
+  const index = Number(params.get('leccion'));
+  lessonIndex = Number.isInteger(index) && index >= 0 && index < lessons.length ? index : 0;
+  render();
 }
 
 function navigate(index) {
-  history.pushState(null, '', '#' + lessons[index].id);
+  if (index < 0 || index >= lessons.length) return;
+  history.pushState(null, '', '?leccion=' + index);
   selectLesson(index, true);
 }
 
 for (const [index, link] of lessonLinks.entries()) {
+  link.href = '?leccion=' + index;
   link.addEventListener('click', (event) => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     navigate(index);
   });
 }
-window.addEventListener('hashchange', () => {
-  const index = locationLesson();
-  if (index >= 0 || !location.hash) selectLesson(Math.max(index, 0));
-});
+window.addEventListener('popstate', readRoute);
 next.addEventListener('click', () => navigate(lessonIndex + 1));
 previous.addEventListener('click', () => navigate(lessonIndex - 1));
-byId('acciones-aula').hidden = false;
-selectLesson(Math.max(locationLesson(), 0));
+byId('quiz-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  const form = new FormData(event.currentTarget);
+  const correct = ['a', 'a', 'a', 'a', 'a'];
+  const score = correct.reduce((sum, answer, index) => sum + (form.get('q' + (index + 1)) === answer ? 1 : 0), 0);
+  byId('quiz-result').textContent = 'Resultado: ' + score + ' de 5. ' + (score >= 4 ? '¡Muy bien! Has completado el repaso.' : 'Repasa los módulos y vuelve a intentarlo.');
+  byId('quiz-result').focus();
+});
+readRoute();
 
 function data(result) {
   if (result.error) throw result.error;
@@ -118,7 +136,7 @@ async function connect() {
       if (request !== requestId) return;
       const saved = data(progress);
       enrolled = Boolean(data(membership));
-      completed = new Set(saved.map((row) => row.lesson_slug));
+      completed = new Set(saved.map((row) => row.lesson_slug).filter((slug) => lessons.some((lesson) => lesson.id === slug)));
       byId('matricula-texto').textContent = enrolled ? 'Estás inscrito en este curso.' : 'Inscríbete para guardar tu avance en tu cuenta.';
       enroll.hidden = enrolled;
       render();
