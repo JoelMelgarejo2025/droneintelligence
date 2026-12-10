@@ -44,3 +44,35 @@
 .academy-page #estudiante button { margin-top: .65rem; }
 .academy-note { font-size: .875rem; }
 @media (max-width: 760px) { .classroom-grid { grid-template-columns: 1fr; } }
+
+/* Aula piloto: space black, brushed titanium, gunmetal steel y orbital blue */
+.academy-page{background:#0b0d10;color:#d4d8dd}
+.academy-page .course-header{border-color:#5e6570}
+.academy-page .course-home,.academy-page a{color:#d4d8dd}
+.academy-page .course-intro p,.academy-page .course-panel p,.academy-page .module-summary,.academy-page .course-note{color:#d4d8dd}
+.academy-page .course-panel,.academy-page .academy-entry,.academy-page .course-card{background:#11151a;border-color:#5e6570;color:#d4d8dd}
+.academy-page .course-tag,.academy-page .module-kicker{color:#8d9aaa}
+.academy-page .course-benefits,.academy-page .course-meta{display:flex;flex-wrap:wrap;gap:.55rem}
+.academy-page .course-benefits span,.academy-page .course-meta span{border:1px solid #5e6570;border-radius:999px;padding:.35rem .7rem;color:#d4d8dd}
+.academy-page .academy-button{background:#0001ff;border-color:#0001ff;color:#fff!important}
+.academy-page .academy-button:hover{background:#2024ff}
+.academy-page .academy-secondary{background:transparent;color:#d4d8dd!important;border-color:#5e6570}
+.academy-page .academy-secondary:hover{background:#202630}
+.academy-page details{border-color:#5e6570}
+.academy-page details summary{color:#d4d8dd}
+.academy-page .course-module{padding:0;overflow:hidden}
+.academy-page .course-module>summary{list-style:none;cursor:pointer;padding:1rem 1.1rem;display:grid;grid-template-columns:1fr;gap:.3rem;position:relative;padding-right:3rem}
+.academy-page .course-module>summary::-webkit-details-marker{display:none}
+.academy-page .course-module>summary:after{content:'+';position:absolute;right:1.2rem;color:#0001ff;font-size:1.5rem}
+.academy-page .course-module[open]>summary:after{content:'−'}
+.academy-page .course-module h2{font-size:1.08rem;line-height:1.3;margin:0;color:#d4d8dd}
+.academy-page .module-body{border-top:1px solid #5e6570;padding:1rem 1.1rem}
+.academy-page .classroom-video{aspect-ratio:16/9;background:#000;overflow:hidden;border:1px solid #5e6570;border-radius:.45rem}
+.academy-page .classroom-video iframe{display:block;width:100%;height:100%;border:0}
+.academy-page .video-fallback{font-size:.9rem}
+.academy-page .video-fallback a,.academy-page .course-moodle-link{color:#7478ff}
+.academy-page .lesson-nav a{color:#d4d8dd}
+.academy-page .lesson-nav a:hover,.academy-page .lesson-nav a[aria-current]{background:#191e25;border-color:#5e6570}
+.academy-page progress{accent-color:#0001ff}
+.academy-page #aula-estado{background:#191e25;color:#d4d8dd}
+.academy-page input{background:#0b0d10;border-color:#5e6570;color:#d4d8dd}
