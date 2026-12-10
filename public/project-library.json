@@ -1,1 +1,392 @@
-[{"id": "drone-6711c703cc9fff0001b4b570", "name": "Proyecto 01 · Ortofoto", "place": "-8.36104, -74.59020", "la": -8.36104311206131, "lo": -74.59019504504448, "source_id": "6711c703cc9fff0001b4b570", "meta": {"bounds": [-74.59238098560246, -8.363671857902762, -74.58800910448652, -8.35841436621986], "display_height": 2047, "display_width": 1703, "resolution": [0.04999899899009983, 0.04999683560119152], "source_crs": "EPSG:32718", "source_height": 11616, "source_width": 9615, "source_file": "6711c703cc9fff0001b4b570.tif", "source_resolution": [0.04999899899009983, 0.04999683560119152], "source_bounds": [544879.5437438587, 9075474.068086207, 545360.2841191485, 9076054.83132855], "public_view": "Vista previa de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."}, "preview": "6711c703cc9fff0001b4b570.png", "preview_url": "/project-previews/6711c703cc9fff0001b4b570.webp"}, {"id": "drone-6735c6c45604c600010b4373", "name": "Proyecto 02 · Ortofoto", "place": "-4.02579, -79.20882", "la": -4.0257894104100425, "lo": -79.20881707015843, "source_id": "6735c6c45604c600010b4373", "meta": {"bounds": [-79.2102004191522, -4.027279419280196, -79.20743372116465, -4.0242994015398885], "display_height": 2048, "display_width": 1901, "resolution": [0.019880000000000002, 0.019880000000000002], "source_crs": "EPSG:32717", "source_height": 16544, "source_width": 15419, "source_file": "6735c6c45604c600010b4373.tif", "source_resolution": [0.019880000000000002, 0.019880000000000002], "source_bounds": [698704.3186700001, 9554639.236600002, 699010.84839, 9554968.131320002], "public_view": "Vista previa de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."}, "preview": "6735c6c45604c600010b4373.png", "preview_url": "/project-previews/6735c6c45604c600010b4373.webp"}, {"id": "drone-66d40bed11a1ae0001f7b075", "name": "Proyecto 03 · Ortofoto", "place": "-12.09728, -77.06558", "la": -12.097282445698752, "lo": -77.06557561032976, "source_id": "66d40bed11a1ae0001f7b075", "meta": {"bounds": [-77.06879544521956, -12.100561851771296, -77.06235577543995, -12.094003039626207], "display_height": 2048, "display_width": 2010, "resolution": [0.054735116805353985, 0.05473754280288542], "source_crs": "EPSG:32718", "source_height": 13162, "source_width": 12712, "source_file": "66d40bed11a1ae0001f7b075.tif", "source_resolution": [0.054735116805353985, 0.05473754280288542], "source_bounds": [274831.6625845065, 8661479.242413176, 275527.45538933616, 8662199.697951548], "public_view": "Vista previa de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."}, "preview": "66d40bed11a1ae0001f7b075.png", "preview_url": "/project-previews/66d40bed11a1ae0001f7b075.webp"}, {"id": "drone-6873342fbef211f370061418", "name": "Proyecto 04 · Ortofoto", "place": "-12.08525, -77.00669", "la": -12.085249387785684, "lo": -77.00668789608471, "source_id": "6873342fbef211f370061418", "meta": {"bounds": [-77.00775556465186, -12.08619835746091, -77.00562022751755, -12.084300418110455], "display_height": 1820, "display_width": 2048, "resolution": [0.03408040000000145, 0.03408039999998989], "source_crs": "EPSG:32718", "source_height": 6112, "source_width": 6778, "source_file": "6873342fbef211f370061418.tif", "source_resolution": [0.03408040000000145, 0.03408039999998989], "source_bounds": [281466.1524254442, 8663114.436688798, 281697.1493766442, 8663322.736093597], "public_view": "Vista previa de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."}, "preview": "6873342fbef211f370061418.png", "preview_url": "/project-previews/6873342fbef211f370061418.webp"}]
+[
+  {
+    "id": "drone-6711c703cc9fff0001b4b570",
+    "name": "Proyecto 01 · Ortofoto",
+    "place": "-8.36104, -74.59020",
+    "la": -8.36104311206131,
+    "lo": -74.59019504504448,
+    "source_id": "6711c703cc9fff0001b4b570",
+    "meta": {
+      "bounds": [
+        -74.59238098560246,
+        -8.363671857902762,
+        -74.58800910448652,
+        -8.35841436621986
+      ],
+      "display_height": 2047,
+      "display_width": 1703,
+      "resolution": [
+        0.04999899899009983,
+        0.04999683560119152
+      ],
+      "source_crs": "EPSG:32718",
+      "source_height": 11616,
+      "source_width": 9615,
+      "source_file": "6711c703cc9fff0001b4b570.tif",
+      "source_resolution": [
+        0.04999899899009983,
+        0.04999683560119152
+      ],
+      "source_bounds": [
+        544879.5437438587,
+        9075474.068086207,
+        545360.2841191485,
+        9076054.83132855
+      ],
+      "public_view": "Vista previa de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."
+    },
+    "preview": "6711c703cc9fff0001b4b570.png",
+    "preview_url": "/project-previews/6711c703cc9fff0001b4b570.webp"
+  },
+  {
+    "id": "drone-6735c6c45604c600010b4373",
+    "name": "Proyecto 02 · Ortofoto",
+    "place": "-4.02579, -79.20882",
+    "la": -4.0257894104100425,
+    "lo": -79.20881707015843,
+    "source_id": "6735c6c45604c600010b4373",
+    "meta": {
+      "bounds": [
+        -79.2102004191522,
+        -4.027279419280196,
+        -79.20743372116465,
+        -4.0242994015398885
+      ],
+      "display_height": 2048,
+      "display_width": 1901,
+      "resolution": [
+        0.019880000000000002,
+        0.019880000000000002
+      ],
+      "source_crs": "EPSG:32717",
+      "source_height": 16544,
+      "source_width": 15419,
+      "source_file": "6735c6c45604c600010b4373.tif",
+      "source_resolution": [
+        0.019880000000000002,
+        0.019880000000000002
+      ],
+      "source_bounds": [
+        698704.3186700001,
+        9554639.236600002,
+        699010.84839,
+        9554968.131320002
+      ],
+      "public_view": "Vista previa de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."
+    },
+    "preview": "6735c6c45604c600010b4373.png",
+    "preview_url": "/project-previews/6735c6c45604c600010b4373.webp"
+  },
+  {
+    "id": "drone-66d40bed11a1ae0001f7b075",
+    "name": "Proyecto 03 · Ortofoto",
+    "place": "-12.09728, -77.06558",
+    "la": -12.097282445698752,
+    "lo": -77.06557561032976,
+    "source_id": "66d40bed11a1ae0001f7b075",
+    "meta": {
+      "bounds": [
+        -77.06879544521956,
+        -12.100561851771296,
+        -77.06235577543995,
+        -12.094003039626207
+      ],
+      "display_height": 2048,
+      "display_width": 2010,
+      "resolution": [
+        0.054735116805353985,
+        0.05473754280288542
+      ],
+      "source_crs": "EPSG:32718",
+      "source_height": 13162,
+      "source_width": 12712,
+      "source_file": "66d40bed11a1ae0001f7b075.tif",
+      "source_resolution": [
+        0.054735116805353985,
+        0.05473754280288542
+      ],
+      "source_bounds": [
+        274831.6625845065,
+        8661479.242413176,
+        275527.45538933616,
+        8662199.697951548
+      ],
+      "public_view": "Vista previa de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."
+    },
+    "preview": "66d40bed11a1ae0001f7b075.png",
+    "preview_url": "/project-previews/66d40bed11a1ae0001f7b075.webp"
+  },
+  {
+    "id": "drone-6873342fbef211f370061418",
+    "name": "Proyecto 04 · Ortofoto",
+    "place": "-12.08525, -77.00669",
+    "la": -12.085249387785684,
+    "lo": -77.00668789608471,
+    "source_id": "6873342fbef211f370061418",
+    "meta": {
+      "bounds": [
+        -77.00775556465186,
+        -12.08619835746091,
+        -77.00562022751755,
+        -12.084300418110455
+      ],
+      "display_height": 1820,
+      "display_width": 2048,
+      "resolution": [
+        0.03408040000000145,
+        0.03408039999998989
+      ],
+      "source_crs": "EPSG:32718",
+      "source_height": 6112,
+      "source_width": 6778,
+      "source_file": "6873342fbef211f370061418.tif",
+      "source_resolution": [
+        0.03408040000000145,
+        0.03408039999998989
+      ],
+      "source_bounds": [
+        281466.1524254442,
+        8663114.436688798,
+        281697.1493766442,
+        8663322.736093597
+      ],
+      "public_view": "Vista previa de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."
+    },
+    "preview": "6873342fbef211f370061418.png",
+    "preview_url": "/project-previews/6873342fbef211f370061418.webp"
+  },
+  {
+    "id": "demo-696850c0a157d1816073ff4e",
+    "name": "Colombia · Ortofoto",
+    "place": "Colombia · 4.86715, -74.06202",
+    "la": 4.86714624342825,
+    "lo": -74.0620231641254,
+    "source_id": "demo-696850c0a157d1816073ff4e",
+    "meta": {
+      "bounds": [
+        -74.0638558726363,
+        4.865607251323795,
+        -74.06019053827316,
+        4.868685559480335
+      ],
+      "display_height": 1720,
+      "display_width": 2048,
+      "resolution": [
+        0.0499990044262322,
+        0.0499982735356202
+      ],
+      "source_crs": "EPSG:32618",
+      "source_height": 6796,
+      "source_width": 8120,
+      "source_file": "696850c0a157d1816073ff4e.tif",
+      "source_resolution": [
+        0.0499990044262322,
+        0.0499982735356202
+      ],
+      "source_bounds": [
+        603801.099,
+        537881.215,
+        604207.091,
+        538221.004
+      ],
+      "public_view": "Vista previa georreferenciada de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."
+    },
+    "preview": "colombia.webp",
+    "preview_url": "/project-previews/colombia.webp"
+  },
+  {
+    "id": "demo-61d4902a89c86000078daf71",
+    "name": "Chile · Ortofoto",
+    "place": "Chile · -33.45104, -70.62206",
+    "la": -33.4510375697801,
+    "lo": -70.6220623399664,
+    "source_id": "demo-61d4902a89c86000078daf71",
+    "meta": {
+      "bounds": [
+        -70.6234570614647,
+        -33.45221795174893,
+        -70.62066739239216,
+        -33.449857107839605
+      ],
+      "display_height": 2048,
+      "display_width": 2420,
+      "resolution": [
+        0.049994098277374,
+        0.0499940982773487
+      ],
+      "source_crs": "EPSG:32719",
+      "source_height": 5158,
+      "source_width": 5107,
+      "source_file": "61d4902a89c86000078daf71.tif",
+      "source_resolution": [
+        0.049994098277374,
+        0.0499940982773487
+      ],
+      "source_bounds": [
+        349113.741,
+        6297403.731,
+        349369.06,
+        6297661.6
+      ],
+      "public_view": "Vista previa georreferenciada de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."
+    },
+    "preview": "chile.webp",
+    "preview_url": "/project-previews/chile.webp"
+  },
+  {
+    "id": "demo-6640f3bf6049ef00013b8548",
+    "name": "Estados Unidos · Ortofoto",
+    "place": "Estados Unidos · 40.77516, -74.13734",
+    "la": 40.7751615190505,
+    "lo": -74.137341870735,
+    "source_id": "demo-6640f3bf6049ef00013b8548",
+    "meta": {
+      "bounds": [
+        -74.1415921817431,
+        40.77001906180979,
+        -74.13309029332993,
+        40.78030368524168
+      ],
+      "display_height": 2048,
+      "display_width": 1693,
+      "resolution": [
+        0.0299998340779034,
+        0.0299993075193648
+      ],
+      "source_crs": "EPSG:32618",
+      "source_height": 37828,
+      "source_width": 23544,
+      "source_file": "6640f3bf6049ef00013b8548.tif",
+      "source_resolution": [
+        0.0299998340779034,
+        0.0299993075193648
+      ],
+      "source_bounds": [
+        572444.101,
+        4513588.865,
+        573150.417,
+        4514723.679
+      ],
+      "public_view": "Vista previa georreferenciada de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."
+    },
+    "preview": "estados-unidos.webp",
+    "preview_url": "/project-previews/estados-unidos.webp"
+  },
+  {
+    "id": "demo-5f5154e2805b400005d7e597",
+    "name": "Reino Unido · Ortofoto",
+    "place": "Reino Unido · 51.48458, -0.08937",
+    "la": 51.4845807006548,
+    "lo": -0.0893702317462591,
+    "source_id": "demo-5f5154e2805b400005d7e597",
+    "meta": {
+      "bounds": [
+        -0.0940083837888705,
+        51.48206258139665,
+        -0.0847314097051841,
+        51.487099688418645
+      ],
+      "display_height": 1112,
+      "display_width": 2048,
+      "resolution": [
+        0.0399976860569492,
+        0.0399985148440966
+      ],
+      "source_crs": "EPSG:32630",
+      "source_height": 13406,
+      "source_width": 15592,
+      "source_file": "5f5154e2805b400005d7e597.tif",
+      "source_resolution": [
+        0.0399976860569492,
+        0.0399985148440966
+      ],
+      "source_bounds": [
+        701771.679,
+        5707463.979,
+        702395.323,
+        5708000.199
+      ],
+      "public_view": "Vista previa georreferenciada de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."
+    },
+    "preview": "reino-unido.webp",
+    "preview_url": "/project-previews/reino-unido.webp"
+  },
+  {
+    "id": "demo-5d1512d557915d0007f8d265",
+    "name": "Dinamarca · Ortofoto",
+    "place": "Dinamarca · 55.77510, 12.50518",
+    "la": 55.7750986549796,
+    "lo": 12.5051827101913,
+    "source_id": "demo-5d1512d557915d0007f8d265",
+    "meta": {
+      "bounds": [
+        12.503360139564146,
+        55.77416173772723,
+        12.507004954709515,
+        55.776035756451876
+      ],
+      "display_height": 1053,
+      "display_width": 2048,
+      "resolution": [
+        0.0499968286811152,
+        0.0500005181232723
+      ],
+      "source_crs": "EPSG:32633",
+      "source_height": 4016,
+      "source_width": 4433,
+      "source_file": "5d1512d557915d0007f8d265.tif",
+      "source_resolution": [
+        0.0499968286811152,
+        0.0500005181232723
+      ],
+      "source_bounds": [
+        343408.66,
+        6183766.329,
+        343630.296,
+        6183967.131
+      ],
+      "public_view": "Vista previa georreferenciada de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."
+    },
+    "preview": "dinamarca.webp",
+    "preview_url": "/project-previews/dinamarca.webp"
+  },
+  {
+    "id": "demo-6a063f1eaadd51d1db86b620",
+    "name": "Nigeria · Ortofoto",
+    "place": "Nigeria · 10.47003, 7.43293",
+    "la": 10.4700272093825,
+    "lo": 7.43292702428887,
+    "source_id": "demo-6a063f1eaadd51d1db86b620",
+    "meta": {
+      "bounds": [
+        7.4316935702780755,
+        10.469301828307934,
+        7.434160427791445,
+        10.470752070713255
+      ],
+      "display_height": 1204,
+      "display_width": 2048,
+      "resolution": [
+        0.0117813707836969,
+        0.0117813707837016
+      ],
+      "source_crs": "EPSG:32632",
+      "source_height": 13497,
+      "source_width": 22856,
+      "source_file": "6a063f1eaadd51d1db86b620.tif",
+      "source_resolution": [
+        0.0117813707836969,
+        0.0117813707837016
+      ],
+      "source_bounds": [
+        328353.654,
+        1157727.893,
+        328622.929,
+        1157886.906
+      ],
+      "public_view": "Vista previa georreferenciada de hasta 2048 píxeles; el TIFF original no se aloja en esta publicación."
+    },
+    "preview": "nigeria.webp",
+    "preview_url": "/project-previews/nigeria.webp"
+  }
+]
