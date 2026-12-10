@@ -24,7 +24,8 @@ function render() {
   const current = lessons[lessonIndex];
   for (const [index, lesson] of lessons.entries()) {
     const active = index === lessonIndex;
-    lesson.hidden = !active;
+    lesson.hidden = false;
+    lesson.open = active;
     if (!active) lesson.querySelector('video')?.pause();
     const link = lessonLinks[index];
     if (active) link.setAttribute('aria-current', 'step');
