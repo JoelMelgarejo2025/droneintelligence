@@ -70,7 +70,7 @@
 .academy-page .classroom-video{aspect-ratio:16/9;background:#000;overflow:hidden;border:1px solid #5e6570;border-radius:.45rem}
 .academy-page .classroom-video iframe{display:block;width:100%;height:100%;border:0}
 .academy-page .video-fallback{font-size:.9rem}
-.academy-page .video-fallback a,.academy-page .course-moodle-link{color:#7478ff}
+.academy-page .video-fallback a,.academy-page .course-resource-link{color:#7478ff}
 .academy-page .lesson-nav a{color:#d4d8dd}
 .academy-page .lesson-nav a:hover,.academy-page .lesson-nav a[aria-current]{background:#191e25;border-color:#5e6570}
 .academy-page progress{accent-color:#0001ff}
@@ -108,7 +108,7 @@
 .classroom-video{width:100%;aspect-ratio:16/9;margin:1rem 0 .6rem;background:#000;overflow:hidden;border:1px solid #5e6570;border-radius:.5rem}
 .classroom-video iframe{display:block;width:100%;height:100%;border:0}
 .video-fallback{margin:.5rem 0 1rem;font-size:.9rem}
-.video-fallback a,.course-moodle-link{color:#9196ff!important}
+.video-fallback a,.course-resource-link{color:#9196ff!important}
 .lesson-takeaway{border-left:3px solid #0001ff;background:#151922;padding:.8rem 1rem;color:#d4d8dd}
 .classroom-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;padding-top:1rem;border-top:1px solid #5e6570}
 .classroom-outline h2{font-size:1.45rem;margin:.35rem 0 1rem}
