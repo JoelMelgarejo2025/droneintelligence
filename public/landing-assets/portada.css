@@ -78,3 +78,49 @@
 .di-home .nav-signup { color: var(--home-accent); font-weight: 700; }
 .di-home #demo-open { width: auto; padding-inline: .7rem; font-size: .82rem; text-decoration: none; }
 .di-home .journey-visual figcaption { border-top: 1px solid var(--home-edge); }
+
+.di-home .carousel-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #afbcc799;
+  border-radius: 50%;
+  background: #11171deb;
+  color: #fff;
+  cursor: pointer;
+}
+.di-home .carousel-prev { left: 16px; }
+.di-home .carousel-next { right: 16px; }
+.di-home .carousel-arrow::before {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+}
+.di-home .carousel-prev::before { transform: translateX(2px) rotate(-135deg); }
+.di-home .carousel-next::before { transform: translateX(-2px) rotate(45deg); }
+.di-home .carousel-arrow:hover { background: #314350; }
+.di-home #demo :is(button, select, a):focus-visible { outline: 2px solid #83d9ff; outline-offset: 3px; }
+.di-home #demo-select {
+  max-width: 58%;
+  padding: 6px 7px;
+  color: #e7e9ec;
+  background: #1e252b;
+  border: 1px solid #58636c;
+  border-radius: 5px;
+  font: inherit;
+  font-size: 12px;
+}
+.di-home #demo-position { color: #c5cdd3; font-size: 11px; }
+@media (max-width: 590px) {
+  .di-home .carousel-prev { left: 9px; }
+  .di-home .carousel-next { right: 9px; }
+  .di-home #demo .window-bottom { height: auto; min-height: 52px; gap: 9px; flex-wrap: wrap; padding-block: 8px; }
+  .di-home #demo-position { order: 3; flex-basis: 100%; }
+}
