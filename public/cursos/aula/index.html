@@ -3,123 +3,108 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Dron o satélite | Aula DroneIntelligence</title>
-  <meta name="description" content="Clase de DroneIntelligence con demostraciones en video, casos de uso y una práctica en el visor.">
-  <link rel="stylesheet" href="../cursos.css?v=16">
-  <link rel="stylesheet" href="../../landing-assets/identidad.css?v=16">
-  <link rel="stylesheet" href="../aula.css?v=16">
+  <title>Aula · Dron o satélite | DroneIntelligence</title>
+  <meta name="description" content="Aula del curso gratuito Dron o satélite: tres lecciones y evaluación.">
+  <link rel="stylesheet" href="../cursos.css?v=18">
+  <link rel="stylesheet" href="../../landing-assets/identidad.css?v=18">
+  <link rel="stylesheet" href="../aula.css?v=23">
   <script src="../../config.js"></script>
-  <script type="module" src="./aula.mjs?v=registro"></script>
+  <script type="module" src="./aula.mjs?v=classroom-flow-3"></script>
 </head>
-<body class="course-page academy-page">
-  <a class="academy-skip" href="#aula">Saltar a la clase</a>
+<body class="course-page academy-page lesson-mode">
   <header class="course-header">
     <nav class="course-shell academy-nav" aria-label="Academia">
-      <a class="course-home" href="../../">DroneIntelligence</a>
-      <a href="../">Catálogo</a>
-      <a href="../../app/espacio.html">Mi espacio</a>
+      <a class="course-home" href="../">DroneIntelligence</a>
+      <a href="../dron-o-satelite/">← Ficha del curso</a>
+      <a href="../">Cursos</a>
     </nav>
   </header>
-  <main class="course-shell" id="aula">
-    <header class="course-intro academy-intro">
-      <span class="course-tag">Curso piloto · Acceso gratuito</span>
-      <h1>Dron o satélite</h1>
-      <p>Elige la fuente de imágenes según el detalle, la cobertura y la frecuencia que necesita un proyecto geoespacial.</p>
-      <p><a href="#cuenta">Iniciar sesión o inscribirme</a></p>
-    </header>
-    <div class="classroom-grid">
+  <main class="course-shell classroom-page">
+    <div class="classroom-topline">
+      <a class="course-crumb-link" href="../dron-o-satelite/">← Volver a Dron o satélite</a>
+      <span class="course-tag">CURSO GRATUITO · 3 LECCIONES</span>
+    </div>
+    <div id="lesson-screen" class="classroom-grid classroom-lesson-layout">
       <div class="classroom-content">
-        <section id="elegir-imagen" class="classroom-lesson course-panel" aria-labelledby="titulo-imagen">
-          <h2 id="titulo-imagen" tabindex="-1">Resolución, cobertura y frecuencia</h2>
-          <p>Un píxel pequeño permite distinguir elementos más pequeños. Para comparar fechas, verifica además la precisión posicional, la nubosidad y la consistencia entre capturas.</p>
-          <figure class="classroom-video">
-            <video controls playsinline preload="metadata" poster="../../landing-assets/project-4.webp" aria-label="Demostración del visor DroneIntelligence">
-              <source src="../../landing-assets/plataforma.mp4" type="video/mp4">
-              <a href="../../landing-assets/plataforma.mp4">Abrir demostración del visor</a>
-            </video>
-            <figcaption>Demostración del visor de DroneIntelligence · Video sin audio</figcaption>
-          </figure>
-          <details>
-            <summary>Guía de observación del video</summary>
-            <p>Observa el cambio de escala entre la vista general y el ortomosaico. Al recorrer la imagen, identifica qué elementos puedes distinguir y qué decisiones requieren verificar la resolución del archivo de origen.</p>
-          </details>
+        <section class="course-panel classroom-player-panel">
+          <div class="lesson-heading-row">
+            <div><span class="module-kicker" id="lesson-kicker">MÓDULO 01</span><h1 id="lesson-title">Drones y observación aérea</h1></div>
+            <span class="lesson-duration">Lección <span id="lesson-count">1</span> de 3</span>
+          </div>
+          <article id="elegir-imagen" class="classroom-lesson" data-index="0">
+            <p>Conoce el dron como plataforma de captura y explora cómo las imágenes aéreas ayudan a observar un territorio.</p>
+            <div class="classroom-video"><iframe src="https://www.youtube-nocookie.com/embed/ERMZVAGUQoA?rel=0" title="Lección 1: Drones y observación aérea" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+            <p class="video-fallback"><a href="https://www.youtube.com/watch?v=ERMZVAGUQoA" target="_blank" rel="noopener">¿No carga el reproductor? Abrir video en YouTube ↗</a></p>
+            <div class="lesson-takeaway"><strong>Al terminar:</strong> identifica qué información puedes obtener de una imagen aérea y qué pregunta quieres responder.</div>
+          </article>
+          <article id="dos-casos" class="classroom-lesson" data-index="1" hidden>
+            <p>Compara las imágenes de dron y satélite según el detalle, el área que cubren y cada cuánto puedes obtener una nueva captura.</p>
+            <div class="classroom-video"><iframe src="https://www.youtube-nocookie.com/embed/3PkqQdX_Ze4?rel=0" title="Lección 2: Dron o satélite, elegir la imagen" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+            <p class="video-fallback"><a href="https://www.youtube.com/watch?v=3PkqQdX_Ze4" target="_blank" rel="noopener">¿No carga el reproductor? Abrir video en YouTube ↗</a></p>
+            <div class="lesson-takeaway"><strong>Al terminar:</strong> selecciona una fuente inicial según el tamaño del área y el nivel de detalle que necesitas.</div>
+          </article>
+          <article id="practica" class="classroom-lesson" data-index="2" hidden>
+            <p>Revisa criterios generales de planificación, seguridad y uso responsable antes de recopilar o interpretar imágenes.</p>
+            <div class="classroom-video"><iframe src="https://www.youtube-nocookie.com/embed/nzV03KSQO7Q?rel=0" title="Lección 3: Uso responsable y calidad de datos" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+            <p class="video-fallback"><a href="https://www.youtube.com/watch?v=nzV03KSQO7Q" target="_blank" rel="noopener">¿No carga el reproductor? Abrir video en YouTube ↗</a></p>
+            <div class="lesson-takeaway"><strong>Al terminar:</strong> recuerda revisar privacidad, permisos, normativa local y contexto de los datos.</div>
+          </article>
+          <div class="classroom-actions" id="acciones-aula">
+            <button class="academy-button academy-secondary" type="button" id="anterior">← Anterior</button>
+            <button class="academy-button academy-secondary" type="button" id="completar">Marcar lección completada</button>
+            <button class="academy-button" type="button" id="siguiente">Siguiente →</button>
+          </div>
+          <p class="academy-note" id="aula-estado" role="status" tabindex="-1"></p>
         </section>
-        <section id="dos-casos" class="classroom-lesson course-panel" aria-labelledby="titulo-casos">
-          <h2 id="titulo-casos" tabindex="-1">Dos casos de uso</h2>
-          <ul>
-            <li><strong>Avance de una obra.</strong> Programa vuelos de dron comparables si necesitas observar cambios dentro de un predio en cada hito.</li>
-            <li><strong>Cambios en una cuenca.</strong> Empieza con series satelitales para comparar la cobertura entre temporadas y usa vuelos en zonas que requieran más detalle.</li>
-          </ul>
-          <figure class="classroom-video">
-            <video controls playsinline preload="none" aria-label="Video de referencia del DJI Matrice 4T">
-              <source src="../../landing-assets/matrice-4e.mp4" type="video/mp4">
-              <a href="../../landing-assets/matrice-4e.mp4">Abrir video de referencia del dron</a>
-            </video>
-            <figcaption>Video de referencia del DJI Matrice 4T · Sin audio</figcaption>
-          </figure>
-          <details>
-            <summary>Guía de observación del video</summary>
-            <p>El dron es la plataforma de captura. Para repetir un levantamiento, documenta el área cubierta, las condiciones de captura y el detalle que necesitas en el producto final.</p>
-          </details>
-        </section>
-        <section id="practica" class="classroom-lesson course-panel" aria-labelledby="titulo-practica">
-          <h2 id="titulo-practica" tabindex="-1">Práctica con un ortomosaico</h2>
-          <ol>
-            <li>Abre el proyecto de ejemplo y acércate a una vía.</li>
-            <li>Identifica un elemento visible y consulta la resolución indicada.</li>
-            <li>Decide si elegirías esa fuente para inventariar una calle o para revisar cambios generales en todo un distrito.</li>
-          </ol>
-          <a class="academy-button" href="../../app/?project=drone-6873342fbef211f370061418&amp;v=7" target="_blank" rel="noopener">Abrir visor en una pestaña nueva</a>
-          <details>
-            <summary>Ver respuesta orientativa</summary>
-            <p>Para elementos pequeños de una calle, el dron aporta detalle. Para revisar primero un distrito, empieza con cobertura satelital y reserva los vuelos para las zonas que requieren inspección detallada.</p>
-          </details>
-        </section>
-        <div class="classroom-actions" id="acciones-aula" hidden>
-          <button class="academy-button academy-secondary" type="button" id="anterior" hidden>Lección anterior</button>
-          <button class="academy-button" type="button" id="completar" hidden>Marcar lección completada</button>
-          <button class="academy-button academy-secondary" type="button" id="siguiente">Siguiente lección</button>
-        </div>
       </div>
-      <aside class="classroom-sidebar" aria-label="Temario y cuenta">
-        <section class="course-panel" aria-labelledby="temario">
-          <h2 id="temario">Lecciones</h2>
-          <div id="avance-panel" hidden>
-            <p id="avance-texto">0 de 3 completadas</p>
-            <progress id="avance" aria-labelledby="avance-texto" max="3" value="0"></progress>
-          </div>
-          <nav aria-label="Lecciones del curso" class="lesson-nav">
-            <a href="#elegir-imagen">Resolución, cobertura y frecuencia<span data-estado="elegir-imagen"></span></a>
-            <a href="#dos-casos">Dos casos de uso<span data-estado="dos-casos"></span></a>
-            <a href="#practica">Práctica con un ortomosaico<span data-estado="practica"></span></a>
+      <aside class="classroom-sidebar" aria-label="Tu recorrido">
+        <section class="course-panel classroom-outline">
+          <span class="course-tag">TU RECORRIDO</span><h2>Contenido del curso</h2>
+          <div id="avance-panel" hidden><p id="avance-texto">0 de 3 completadas</p><progress id="avance" aria-labelledby="avance-texto" max="3" value="0"></progress></div>
+          <nav aria-label="Lecciones" class="lesson-nav">
+            <a href="?leccion=0" data-lesson="0" aria-current="step"><span>01 · Drones y observación aérea</span><small data-estado="elegir-imagen"></small></a>
+            <a href="?leccion=1" data-lesson="1"><span>02 · Dron o satélite</span><small data-estado="dos-casos"></small></a>
+            <a href="?leccion=2" data-lesson="2"><span>03 · Uso responsable</span><small data-estado="practica"></small></a>
+            <a class="quiz-nav" href="?quiz=1"><span>✓ · Evaluación final</span><small>Quiz de repaso</small></a>
           </nav>
-        </section>
-        <section class="course-panel" aria-labelledby="cuenta">
-          <h2 id="cuenta">Mi aprendizaje</h2>
-          <p id="aula-estado" role="status" tabindex="-1"></p>
-          <noscript><p>Activa JavaScript para iniciar sesión y guardar el avance.</p></noscript>
-          <div id="invitado" hidden>
-            <p>Usa tu cuenta de DroneIntelligence para inscribirte y guardar el avance.</p>
-            <details id="acceso-aula">
-              <summary>Iniciar sesión</summary>
-              <form id="login-aula" method="post">
-                <label>Correo <input name="email" type="email" autocomplete="email" required></label>
-                <label>Contraseña <input name="password" type="password" autocomplete="current-password" required></label>
-                <button class="academy-button" type="submit">Entrar al aula</button>
-              </form>
-              <p class="academy-note"><a href="../../app/espacio.html">Recuperar contraseña en Mi espacio</a></p>
-            </details>
-            <p><a class="academy-button academy-secondary" href="../../app/espacio.html?vista=registro">Registrarte</a></p>
-          </div>
-          <div id="estudiante" hidden>
-            <p id="matricula-texto">Consultando tu matrícula…</p>
-            <button class="academy-button" type="button" id="inscribirme" hidden>Inscribirme gratis</button>
-            <button class="academy-button academy-secondary" type="button" id="reintentar-aula" hidden>Reintentar consulta</button>
-            <button class="academy-button academy-secondary" type="button" id="salir-aula">Cerrar sesión</button>
+          <div class="classroom-account">
+            <h3>Mi aprendizaje</h3>
+            <div id="invitado" hidden>
+              <p>Inicia sesión para inscribirte y guardar tu avance.</p>
+              <details id="acceso-aula"><summary>Iniciar sesión</summary>
+                <form id="login-aula">
+                  <label>Correo <input name="email" type="email" autocomplete="email" required></label>
+                  <label>Contraseña <input name="password" type="password" autocomplete="current-password" required></label>
+                  <button class="academy-button" type="submit">Entrar</button>
+                </form>
+              </details>
+              <a class="academy-note" href="../../app/espacio.html?vista=registro">Crear cuenta</a>
+            </div>
+            <div id="estudiante" hidden>
+              <p id="matricula-texto">Consultando tu matrícula…</p>
+              <button class="academy-button" type="button" id="inscribirme" hidden>Inscribirme gratis</button>
+              <button class="academy-button academy-secondary" type="button" id="reintentar-aula" hidden>Reintentar</button>
+              <button class="academy-note" type="button" id="salir-aula">Cerrar sesión</button>
+            </div>
           </div>
         </section>
       </aside>
     </div>
+    <section id="quiz-screen" class="course-panel classroom-quiz" hidden>
+      <a class="course-crumb-link" href="?leccion=2">← Volver a la última lección</a>
+      <span class="course-tag">EVALUACIÓN FINAL</span>
+      <h1>Quiz · Dron o satélite</h1>
+      <p>Responde estas cinco preguntas de repaso sobre los conceptos generales del curso.</p>
+      <form id="quiz-form">
+        <fieldset><legend>1. ¿Qué suele aportar un vuelo de dron?</legend><label><input type="radio" name="q1" value="a" required> Detalle alto en un área acotada</label><label><input type="radio" name="q1" value="b"> Cobertura de todo el planeta en una captura</label></fieldset>
+        <fieldset><legend>2. Para estudiar cambios amplios en una región, ¿qué conviene explorar primero?</legend><label><input type="radio" name="q2" value="a" required> Una imagen satelital de cobertura extensa</label><label><input type="radio" name="q2" value="b"> Un vuelo sobre un solo predio</label></fieldset>
+        <fieldset><legend>3. ¿Qué debes comparar al elegir imágenes para analizar cambios?</legend><label><input type="radio" name="q3" value="a" required> Fechas, detalle, cobertura y condiciones de captura</label><label><input type="radio" name="q3" value="b"> Solo el nombre del archivo</label></fieldset>
+        <fieldset><legend>4. Antes de operar un dron, ¿qué conviene revisar?</legend><label><input type="radio" name="q4" value="a" required> Seguridad, permisos, privacidad y reglas locales</label><label><input type="radio" name="q4" value="b"> Solo el color del equipo</label></fieldset>
+        <fieldset><legend>5. ¿Cómo eliges entre dron y satélite?</legend><label><input type="radio" name="q5" value="a" required> Según la pregunta, el área, el detalle y la frecuencia</label><label><input type="radio" name="q5" value="b"> Siempre se usa la misma fuente</label></fieldset>
+        <button class="academy-button" type="submit">Ver resultado</button>
+      </form>
+      <p id="quiz-result" role="status" aria-live="polite"></p>
+    </section>
   </main>
 </body>
 </html>
